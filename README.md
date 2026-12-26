@@ -2,7 +2,7 @@
 
 Explore the Chinese calendar and solar time.
 
-**[Try online · 在线体验](https://shengtenghou4-star.github.io/pillar-calendar/)** · [Download · 离线包](https://github.com/shengtenghou4-star/pillar-calendar/releases/download/v1.0.0-rc.2/pillar-calendar-v1.0.0-rc.2.zip) · [Feedback](https://github.com/shengtenghou4-star/pillar-calendar/issues)
+**[Try online · 在线体验](https://huggingface.co/spaces/shengtenghou4/pillar-calendar)** · [Download · 离线包](https://github.com/shengtenghou4-star/pillar-calendar/releases/download/v1.0.0-rc.2/pillar-calendar-v1.0.0-rc.2.zip) · [Feedback](https://github.com/shengtenghou4-star/pillar-calendar/issues)
 
 从公历日期和当地时间计算四柱、农历与十年周期。
 
